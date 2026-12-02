@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E2C97E;
+  --gold-dark: #8B6914;
+  --gold-pale: #F5E6C0;
+  --cream: #FAF7F2;
+  --cream-alt: #F5EFE6;
+  --cream-dark: #EDE4D8;
+  --brown: #120A04;
+  --brown-mid: #2C1A0E;
+  --brown-light: #5C3D28;
+  --text-primary: #120A04;
+  --text-secondary: #2C1A0E;
+  --text-body: #3A2210;
+  --text-muted: #5C3D28;
+  --text-faint: #8A6A52;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF7F2;
+  color: #120A04;
+  font-family: 'Jost', 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  font-size: 16px;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+}
+
+/* ── HEADING FONT ── */
+.font-serif {
+  font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+}
+
+/* ── GLOBAL HEADING STYLES ── */
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+  color: #120A04;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: clamp(2.6rem, 6vw, 5rem); font-weight: 700; }
+h2 { font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 700; }
+h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); font-weight: 600; }
+
+/* ── BODY TEXT ── */
+p {
+  color: #3A2210;
+  line-height: 1.85;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-family: 'Jost', 'DM Sans', sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: #C9A84C;
+}
+
+/* ── GOLD TEXT GRADIENT ── */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #C9A84C 0%, #E2C97E 50%, #8B6914 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+::selection {
+  background-color: #C9A84C;
+  color: #FAF7F2;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #F5EFE6; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #C9A84C, #8B6914); border-radius: 10px; }
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.88); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-8px); }
+}
+
+.animate-fade-up    { animation: fadeUp   0.75s cubic-bezier(0.22,1,0.36,1) forwards; }
+.animate-fade-in    { animation: fadeIn   0.75s ease forwards; }
+.animate-scale-in   { animation: scaleIn  0.65s cubic-bezier(0.22,1,0.36,1) forwards; }
+.animate-float      { animation: float 4s ease-in-out infinite; }
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+.delay-600 { animation-delay: 0.6s; }
+.delay-700 { animation-delay: 0.7s; }
+.delay-800 { animation-delay: 0.8s; }
+
+/* ── HERO SHIMMER ── */
+.hero-shimmer {
+  background: linear-gradient(90deg, #E2C97E 0%, #C9A84C 30%, #FFF5D6 55%, #C9A84C 70%, #8B6914 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 5s linear infinite;
+}
+
+/* ── PREMIUM CARD HOVER ── */
+.card-hover {
+  transition: transform 0.4s cubic-bezier(0.22,1,0.36,1), box-shadow 0.4s ease;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 60px rgba(201,168,76,0.15);
+}
+
+/* ── GOLD UNDERLINE ── */
+.gold-underline {
+  position: relative;
+}
+.gold-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: #C9A84C;
+  transition: width 0.3s ease;
+}
+.gold-underline:hover::after { width: 100%; }

@@ -1,0 +1,47 @@
+
+import { useEffect, useRef, useState } from "react";
+
+const useScrollAnimation = (options = {}) => {
+  const elementRef = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
+
+  const {
+    threshold = 0.15,
+    rootMargin = "0px 0px -50px 0px",
+    triggerOnce = true,
+  } = options;
+
+  useEffect(() => {
+    const element = elementRef.current;
+
+    if (!element) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+
+          if (triggerOnce) {
+            observer.unobserve(element);
+          }
+        } else if (!triggerOnce) {
+          setIsVisible(false);
+        }
+      },
+      {
+        threshold,
+        rootMargin,
+      }
+    );
+
+    observer.observe(element);
+
+    return () => {
+      observer.disconnect();
+    };
+  }, [threshold, rootMargin, triggerOnce]);
+
+  return [elementRef, isVisible];
+};
+
+export default useScrollAnimation;
