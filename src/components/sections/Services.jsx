@@ -62,8 +62,9 @@ const Services = () => {
           {services.map((s) => {
             const Icon = s.icon;
             return (
-              <div key={s.number} className="group relative overflow-hidden border border-[#EDE4D8] bg-white p-5 shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-[#C9A84C]/50 hover:shadow-[0_20px_60px_rgba(201,168,76,0.14)] sm:p-7">
-                <span className="absolute right-4 top-4 font-serif text-5xl font-bold text-[#C9A84C]/8 transition-colors duration-500 group-hover:text-[#C9A84C]/15 sm:right-6 sm:top-6">{s.number}</span>
+              <div key={s.number} className="group relative overflow-hidden border border-[#EDE4D8] bg-[#FAF7F2] p-5 shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-[#C9A84C]/60 hover:shadow-[0_20px_60px_rgba(201,168,76,0.18)] sm:p-7">
+                <div className="absolute inset-0 bg-gradient-to-br from-[#C9A84C]/0 to-[#C9A84C]/0 transition-all duration-500 group-hover:from-[#C9A84C]/[0.03] group-hover:to-[#8B6914]/[0.05]" />
+                <span className="absolute right-4 top-4 font-serif text-6xl font-bold text-[#C9A84C]/[0.06] transition-colors duration-500 group-hover:text-[#C9A84C]/[0.12] sm:right-6 sm:top-6">{s.number}</span>
 
                 <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-[#C9A84C]/10 transition-all duration-500 group-hover:bg-[#C9A84C] sm:mb-6 sm:h-14 sm:w-14">
                   <Icon className="text-xl text-[#C9A84C] transition-all duration-500 group-hover:text-white group-hover:scale-125 sm:text-2xl" />

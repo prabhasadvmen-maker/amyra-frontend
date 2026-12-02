@@ -18,8 +18,12 @@
   --text-faint: #8A6A52;
 }
 
-* {
+html {
   scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {

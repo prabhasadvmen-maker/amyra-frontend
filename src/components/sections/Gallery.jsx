@@ -57,12 +57,12 @@ const Gallery = () => {
               style={{ height: item.large ? "220px" : "200px" }}
             >
               <img src={item.image} alt={item.title} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-110" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#3B1F0A]/80 via-[#3B1F0A]/10 to-transparent opacity-70 transition duration-500 group-hover:opacity-90" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#3B1F0A]/30 via-transparent to-transparent opacity-50 transition duration-500 group-hover:opacity-70" />
               <div className="absolute inset-2 border border-[#C9A84C]/0 transition duration-500 group-hover:border-[#C9A84C]/60 sm:inset-3" />
               <div className="absolute inset-x-0 bottom-0 p-3 sm:p-5">
-                <span className="mb-1 block text-[9px] font-semibold uppercase tracking-[0.2em] text-[#E2C97E] sm:text-[10px] sm:tracking-[0.25em]">{item.category}</span>
+                <span className="mb-1 block text-[9px] font-semibold uppercase tracking-[0.2em] text-[#C9A84C] sm:text-[10px] sm:tracking-[0.25em]">{item.category}</span>
                 <div className="flex items-center justify-between">
-                  <h3 className="font-serif text-base text-[#FAF7F2] sm:text-xl lg:text-2xl">{item.title}</h3>
+                  <h3 className="font-serif text-base font-bold text-[#E2C97E] sm:text-xl lg:text-2xl">{item.title}</h3>
                   <span className="flex h-7 w-7 items-center justify-center rounded-full border border-[#C9A84C]/60 text-[#C9A84C] opacity-0 transition duration-300 group-hover:opacity-100 sm:h-9 sm:w-9">
                     <FaExternalLinkAlt className="text-[10px] sm:text-xs" />
                   </span>

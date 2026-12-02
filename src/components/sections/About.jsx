@@ -33,9 +33,8 @@ const About = () => {
                 </div>
               </div>
               <div className="absolute -bottom-3 -left-3 h-10 w-10 border-b-2 border-l-2 border-[#C9A84C] sm:-bottom-4 sm:-left-4 sm:h-14 sm:w-14" />
-              <div className="absolute -bottom-6 right-3 flex h-16 w-16 flex-col items-center justify-center rounded-full border-2 border-[#C9A84C]/60 bg-[#FAF7F2] shadow-xl sm:-bottom-8 sm:-right-6 sm:h-24 sm:w-24">
-                <img src="/Amyra brand logo.png" alt="Amyra Concepts" className="h-7 w-7 object-contain sm:h-10 sm:w-10" onError={(e) => { e.target.outerHTML = '<span class="font-serif text-xl text-[#C9A84C]">A</span>'; }} />
-                <span className="mt-0.5 text-[6px] font-semibold uppercase tracking-[0.15em] text-[#6B4C35] sm:mt-1 sm:text-[7px]">Amyra Concepts</span>
+              <div className="absolute -bottom-6 right-3 flex h-20 w-20 flex-col items-center justify-center rounded-full border-2 border-[#C9A84C]/60 bg-[#FAF7F2] shadow-xl sm:-bottom-10 sm:-right-6 sm:h-28 sm:w-28">
+                <img src="/Amyra brand logo.png" alt="Amyra Concepts" className="h-14 w-14 object-contain sm:h-20 sm:w-20" onError={(e) => { e.target.outerHTML = '<span class="font-serif text-2xl text-[#C9A84C]">A</span>'; }} />
               </div>
             </div>
           </div>

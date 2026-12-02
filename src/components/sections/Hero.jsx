@@ -13,8 +13,8 @@ const Hero = () => {
           <source src="/Hero section vedio.mp4" type="video/mp4" />
         </video>
       </div>
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1C0E05]/92 via-[#3B1F0A]/72 to-[#1C0E05]/45" />
-      <div className="absolute inset-0 bg-gradient-to-t from-[#1C0E05]/90 via-transparent to-[#1C0E05]/25" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#3B1F0A]/80 via-[#5C3010]/40 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#3B1F0A]/70 via-transparent to-transparent" />
       <div className="pointer-events-none absolute -left-20 top-1/3 h-[300px] w-[300px] rounded-full bg-[#C9A84C]/10 blur-[120px] sm:h-[500px] sm:w-[500px]" />
 
       {/* CORNER ACCENTS */}
@@ -38,10 +38,10 @@ const Hero = () => {
 
           {/* Heading */}
           <h1 className="opacity-0 animate-fade-up delay-200 font-serif leading-[1.06]">
-            <span className="block text-[36px] font-light text-[#FAF7F2]/90 sm:text-5xl md:text-6xl lg:text-[78px]">
+            <span className="block text-[36px] font-light text-white sm:text-5xl md:text-6xl lg:text-[78px]">
               We Turn Your Dreams
             </span>
-            <span className="block text-[36px] font-light text-[#FAF7F2]/90 sm:text-5xl md:text-6xl lg:text-[78px]">
+            <span className="block text-[36px] font-light text-white sm:text-5xl md:text-6xl lg:text-[78px]">
               Into{" "}
               <em className="hero-shimmer not-italic font-semibold">Unforgettable Moments.</em>
             </span>
@@ -55,10 +55,10 @@ const Hero = () => {
           </div>
 
           {/* Subtext */}
-          <p className="opacity-0 animate-fade-up delay-400 mt-5 max-w-xl text-[13px] leading-[1.85] text-[#EDE4D8]/80 sm:text-[15px] sm:leading-[1.9] lg:text-[16px]">
+          <p style={{color: "#E2C97E"}} className="opacity-0 animate-fade-up delay-400 mt-5 max-w-xl text-[13px] leading-[1.85] sm:text-[15px] sm:leading-[1.9] lg:text-[16px]">
             From breathtaking weddings to sophisticated corporate gatherings, Amyra Concepts brings your vision to life through thoughtful planning, creative concepts and exceptional event experiences.
           </p>
-          <p className="opacity-0 animate-fade-up delay-500 mt-3 max-w-xl text-[12px] leading-[1.8] text-[#EDE4D8]/60 sm:text-[13.5px] lg:text-[14px]">
+          <p style={{color: "#C9A84C"}} className="opacity-0 animate-fade-up delay-500 mt-3 max-w-xl text-[12px] leading-[1.8] sm:text-[13.5px] lg:text-[14px]">
             Every celebration deserves to be extraordinary. Let us create something truly memorable.
           </p>
 
@@ -81,7 +81,7 @@ const Hero = () => {
               { icon: BsBuildingsFill, label: "Corporate" },
               { icon: MdCelebration, label: "Celebrations" },
             ].map(({ icon: Icon, label }, i) => (
-              <span key={label} className="flex items-center gap-2 text-[10px] uppercase tracking-[0.28em] text-[#EDE4D8]/55 sm:text-[11px]">
+              <span key={label} className="flex items-center gap-2 text-[10px] uppercase tracking-[0.28em] text-white/70 sm:text-[11px]">
                 {i > 0 && <span className="mr-1 text-[#C9A84C]/50">✦</span>}
                 <Icon className="text-[#C9A84C] text-sm" />
                 {label}
@@ -95,10 +95,10 @@ const Hero = () => {
       <div className="relative z-10 opacity-0 animate-fade-up delay-700 border-t border-[#C9A84C]/20 bg-[#1C0E05]/65 backdrop-blur-md">
         <div className="mx-auto grid max-w-5xl grid-cols-2 divide-x divide-[#C9A84C]/15 sm:grid-cols-4">
           {[
-            { number: "—", label: "Events Delivered" },
-            { number: "—", label: "Happy Clients" },
-            { number: "—", label: "Event Categories" },
-            { number: "—", label: "Locations Served" },
+            { number: "500+", label: "Events Delivered" },
+            { number: "450+", label: "Happy Clients" },
+            { number: "6+", label: "Event Categories" },
+            { number: "20+", label: "Locations Served" },
           ].map((s) => (
             <div key={s.label} className="group flex flex-col items-center justify-center px-2 py-4 transition-colors duration-300 hover:bg-[#C9A84C]/10 sm:px-4 sm:py-5">
               <span className="font-serif text-xl font-semibold text-[#C9A84C] sm:text-2xl lg:text-3xl">{s.number}</span>

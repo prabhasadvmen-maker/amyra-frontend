@@ -18,9 +18,9 @@ const steps = [
 
 const HowItWorks = () => {
   return (
-    <section id="process" className="relative overflow-hidden bg-[#FAF7F2] py-14 sm:py-20 lg:py-28">
-      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#C9A84C]/[0.07] blur-[120px]" />
-      <div className="pointer-events-none absolute -right-40 bottom-10 h-80 w-80 rounded-full bg-[#C9A84C]/[0.07] blur-[120px]" />
+    <section id="process" className="relative overflow-hidden bg-[#F5EFE6] py-16 sm:py-20 lg:py-28">
+      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#C9A84C]/10 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-10 h-80 w-80 rounded-full bg-[#C9A84C]/10 blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="mb-12 text-center sm:mb-20">
@@ -38,14 +38,14 @@ const HowItWorks = () => {
           </p>
         </div>
 
-        <div className="relative grid grid-cols-1 gap-8 sm:gap-12 md:grid-cols-3 md:gap-8">
-          <div className="absolute left-[16.66%] right-[16.66%] top-[43px] hidden h-px bg-gradient-to-r from-transparent via-[#C9A84C]/40 to-transparent md:block" />
+        <div className="relative grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-3">
+          <div className="absolute left-[16.66%] right-[16.66%] top-[43px] hidden h-px bg-gradient-to-r from-transparent via-[#C9A84C]/30 to-transparent md:block" />
 
           {steps.map((step, i) => {
             const Icon = step.icon;
             return (
               <div key={step.number} className="group relative flex flex-col items-center text-center">
-                <div className="relative z-10 mb-6 flex h-[70px] w-[70px] items-center justify-center rounded-full border-2 border-[#C9A84C]/30 bg-white shadow-[0_4px_20px_rgba(201,168,76,0.15)] transition-all duration-500 group-hover:border-[#C9A84C] group-hover:bg-[#C9A84C] group-hover:shadow-[0_8px_30px_rgba(201,168,76,0.35)] sm:mb-9 sm:h-[86px] sm:w-[86px]">
+                <div className="relative z-10 mb-6 flex h-[70px] w-[70px] items-center justify-center rounded-full border-2 border-[#C9A84C]/40 bg-[#FAF7F2] shadow-[0_4px_20px_rgba(201,168,76,0.15)] transition-all duration-500 group-hover:border-[#C9A84C] group-hover:bg-[#C9A84C] group-hover:shadow-[0_8px_30px_rgba(201,168,76,0.35)] sm:mb-9 sm:h-[86px] sm:w-[86px]">
                   <Icon className="text-2xl text-[#C9A84C] transition-all duration-500 group-hover:text-white group-hover:scale-125 sm:text-3xl" />
                   <span className="absolute -right-1.5 -top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-[#C9A84C] text-[9px] font-bold text-white shadow-sm sm:-right-2 sm:-top-2 sm:h-8 sm:w-8 sm:text-[10px]">{step.number}</span>
                 </div>
